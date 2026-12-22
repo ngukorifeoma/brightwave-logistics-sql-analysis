@@ -53,6 +53,8 @@ Joins, subqueries, CTEs, window functions (`DENSE_RANK`, `LAG`, running totals),
 
 ## Sample results
 ![Table counts](images/a1-table-counts.png)
+![access location distribution](images/B6-access-location-distribution-within-each-data-classification.png)
+
 
 ## How to run
 1. Load the five tables into a MySQL 8.0+ database.
